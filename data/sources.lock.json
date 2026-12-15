@@ -1,6 +1,6 @@
 {
   "gares_voyageurs": {
-    "data_processed": "2026-12-07T13:43:06+00:00",
+    "data_processed": "2026-12-14T13:43:05+00:00",
     "records_count": 2792
   },
   "intercites": {
@@ -11,7 +11,7 @@
   "ter": {
     "data_processed": "2026-11-20T15:02:22+00:00",
     "records_count": 2408,
-    "dernier_mois": "2026-10"
+    "dernier_mois": "2026-11"
   },
   "tgv_aqst": {
     "data_processed": "2026-10-02T10:10:31+00:00",
